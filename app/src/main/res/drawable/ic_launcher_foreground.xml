@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hoja de bloc redondeada -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 h40 a6,6 0 0,1 6,6 v44 a6,6 0 0,1 -6,6 h-40 a6,6 0 0,1 -6,-6 v-44 a6,6 0 0,1 6,-6 z" />
+    <!-- Línea de tilde / primer producto -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M37,40 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 z" />
+    <path
+        android:fillColor="#18181B"
+        android:pathData="M48,38 h22 a2,2 0 0,1 0,4 h-22 a2,2 0 0,1 0,-4 z" />
+    <!-- Segundo producto -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M37,53 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 z" />
+    <path
+        android:fillColor="#18181B"
+        android:pathData="M48,51 h17 a2,2 0 0,1 0,4 h-17 a2,2 0 0,1 0,-4 z" />
+    <!-- Línea total inferior -->
+    <path
+        android:fillColor="#E4E4E7"
+        android:pathData="M36,64 h36 a1,1 0 0,1 0,2 h-36 a1,1 0 0,1 0,-2 z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M50,70 h22 a2.5,2.5 0 0,1 0,5 h-22 a2.5,2.5 0 0,1 0,-5 z" />
+</vector>
